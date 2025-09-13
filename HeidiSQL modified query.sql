@@ -1,0 +1,1 @@
+SELECT product_id, name, price, category_id FROM products;
